@@ -15,9 +15,7 @@ Dans le cadre de son travaille, [Nom du client] se retrouve obligé de notifier 
 ***
 
 ## Objectif du client
-Dans le cadre de son travail et pour gagner d'avantage de temps à consacrer à d'autres activités, Mr.Dupond voudrais être en possession d'une application de gestion spécialisé dans le travail d'enquêteur; un logiciel permettant d'enregistrer, analyser, modifier et effacer les enquêtes ainsi que tout ses éléments. Il offrirait la capacité de se renseigné sur n'importe quelle enquête en très peu de temps.
-
-L'objectif final est de pouvoir obtenir et optimiser son temps, pouvant être réattribuer à d'autres activités.
+Pour pouvoir simplifier les manœuvres de modifications du système, [Nom du client] aimerait disposer d'une application de surveillance permettant de notifier les autres employés des changements éventuels dans le répertoire du système de gestion afin de automatiquement modifier les métadonnées inscrit dans un fichier CSV mais aussi de garder une fichier des logs de tout changement parut dans le répertoire. 
 
 ***
 
