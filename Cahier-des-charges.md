@@ -10,9 +10,7 @@ Ciamala Kombe Greg Mukendi<br>
 ***
 
 ## Présentation du Projet et de la problématique
-L'enquêteur Dupond se trouve submergé par une quantité considérable de documents d'enquêtes. Il est donc très difficile d'organiser et de retrouver les éléments nécessaires pour une enquête, ce qui lui coûte énormément de temps qui pourrait être utilisé à d'autres activités.
-
-Monsieur Dupond souhaite disposer d'un outil facilitant la gestion d'enquêtes, y compris leur enregistrement, leurs informations, le tout dans le but de réduire la quantité de documents papier
+Dans le cadre de son travaille, [Nom du client] se retrouve obliger de notifier personnellement les employées en cas de changements sur le système de gestion, ce qui lui fait perdre un temps conséquents et rend sa présence dans l'entreprise impératif en cas de modification du système.
 
 ***
 
