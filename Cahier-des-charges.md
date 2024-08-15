@@ -5,7 +5,7 @@ Ciamala Kombe Greg Mukendi<br>
 ***
 
 ## Description du client
-Monsieur Martin Dupond travaille dans la police depuis plus de 15 ans, il se spécialise dans les enquêtes criminelles. Son rôle consiste à résoudre les enquêtes et à enregistrer toutes les informations qui y sont liées.
+[Nom du client] est un gestionnaire d'informatique d'une entreprise de comptabilité qui s'occupe de la gestion d'un système de fichier en ligne permettant de déposer des factures et justificatifs pour ses clients.
 
 ***
 
