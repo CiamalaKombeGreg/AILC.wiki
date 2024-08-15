@@ -20,9 +20,9 @@ Pour pouvoir simplifier les manœuvres de modifications du système, [Nom du cli
 ***
 
 ## Les intervenants
-Du coté client nous avons M.Dupond qui est un enquêteur de police.<br>
-
-Le prestataire est le groupe 2TL2-1, représenté par C.Martin, C.K.Greg et Z.Wilfried. 
+| Client  | Préstataire |
+| ------------- | ------------- |
+| [Nom du client]  | Ciamala Kombe Greg  |
 
 ***
 
