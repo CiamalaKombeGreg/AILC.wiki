@@ -27,14 +27,7 @@ Pour pouvoir simplifier les manœuvres de modifications du système, [Nom du cli
 ***
 
 ## Les utilisateurs et public cible
-Le programme sera exploité par M.Dupond et l'ensemble de ses collègues travaillant sur les enquêtes.  
-
-***
-
-## Planification et organisation
-Les intervenants se sont accordés sur une réunion de feedback en début, milieu et fin de projet. Le projet sera réalisé sans contrainte de temps. La présentation sera réalisée par le groupe 2TL2-1 pour M.Dupond qui pourra évaluer l'avancée du projet et s'il y a des modifications a faire.
-
-En ce qui concerne le MVP il regroupera les fonctionnalités de base comme l'enregistrement d'enquêtes et la visualisation de ses informations. M.Dupond devra validé l'adéquation des services sur base du prototype du point de vue fonctionnel.
+Ce système sera exploitée pour tous employées de l'entreprise utilisant le système de gestion de notre client (compris). 
 
 ***
 
@@ -71,11 +64,6 @@ Le client pourrait avoir la possibilité de recevoir des notifications sous form
 
 ### Gestion de la maintenance 
 Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
-
-***
-
-## MVP
-Un programme qui va gérer plusieurs enquêtes en les regroupant et en les catégorisant par rapport à la gravité des faits et à la date de l’enquête. Chaque enquête sera implémentée avec différentes catégories comme le type d’enquête (infraction, délit, crime), la liste des suspects, le lieu du crime, la date ou encore les preuves et les témoins.
 
 ***
 
