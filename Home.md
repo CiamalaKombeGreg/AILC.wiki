@@ -1,1 +1,2 @@
-Welcome to the AILC wiki!
+** Etudiants ayant participées **
+- Ciamala Kombe Mukendi Greg
