@@ -10,7 +10,7 @@ Ciamala Kombe Greg Mukendi<br>
 ***
 
 ## Présentation du Projet et de la problématique
-Dans le cadre de son travaille, [Nom du client] se retrouve obliger de notifier personnellement les employées en cas de changements sur le système de gestion, ce qui lui fait perdre un temps conséquents et rend sa présence dans l'entreprise impératif en cas de modification du système.
+Dans le cadre de son travaille, [Nom du client] se retrouve obligé de notifier personnellement les employées en cas de changements sur le système de gestion, ce qui lui fait perdre un temps conséquents et rend sa présence dans l'entreprise impératif en cas de modification du système.
 
 ***
 
