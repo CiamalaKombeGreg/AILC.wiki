@@ -34,41 +34,33 @@ Ce système sera exploitée pour tous employées de l'entreprise utilisant le sy
 ## Demandes fonctionnelles
 
 ### Objectifs principaux
-Le client souhaite un logiciel développé en python avec la possibilité de créer, se connecter sur plusieurs profils et lui permettant de centraliser les différents enquêtes et de les catégoriser par état (toujours en cours ou terminée). Elles devront être regroupées sur une interface graphique ainsi que les différentes informations qui les concernent, telles que:
-* La liste des suspects
-* Les différents lieux concernés
-* Les preuves (empreintes, analyse d'ADN, enregistrement audio et visuel, etc)
-* Un indicateur du taux de criminalité par rapport au nombre d'enquête pour un lieu donné
+Le client souhaite une application fonctionnelle permettant de surveiller et notifier les employées et utilitaires du système de gestion de tout changement apporté au répertoire regroupant factures et justificatifs, cet application doit être capable de :
+* extraire les métadonnées de chaque fichier d'un répertoire compris par nom, date de création, date de modification et taille
+* stockées ces métadonnées dans un fichier CSV
+* surveiller tout changement apporté aux fichiers de ce répertoire (suppression, ajout ou modification) via l'utilisation du module Watchdog
+* inscrire les évènements et changement dans un fichier log
+* modifier dans le fichier CSV la ligne de métadonnées concernée en cas de modification du fichier correspondant.
 
-### Implémentation supplémentaire pour les preuves
+### Fichier log
 
-M.Dupond souhaiterait avoir la possibilité de voir les lieux du crime d'un point de vue satellitaire à l'aide d'une interface, l'enqueteur voudrait aussi l'ajout d'enregistrement audio (intérrogatoire).
-
-### Outils complémentaire
-
-Le client souhaite un algorithme lui permettant de voir les probabilités qu'un suspect soit potentiellement coupable ou non. Il voudrait aussi la possibilité de pouvoir afficher une ligne temporelle sur les activités d'un suspect comme par exemple où se trouvait le suspect à une date et heure donnée.Pour se détendre avec ses collègues M.Dupond aimerait avoir un blog (chat textuel) où il pourrait plaisanter avec les autres enquêteurs. Pour pouvoir améliorer l'organisation des enquêtes il souhaiterait la création d'un agenda commun entre collègues.
+Chaque évènements apportées aux fichiers du répertoires (Suppression, création et modification) doivent être encodée dans un fichier log adaptée. Chaque retranscription doit comprendre les métadonnées concernés ainsi que le type d'évènements.
 
 ***
 
 ## Exigences non fonctionnel
 
-Etant donné que le client travail pour la police les interfaces et différents visuel du programme doivent être sobre et en conformité avec son métier. Il voudrait aussi que le programme soit réalisé en python et l'utilisation d'une classe générique pour les dossiers criminels. 
+L'application devra comprendre une interface en ligne de commande et devra . Le client voudrait aussi que le programme soit réalisé en python. 
 
 ***
 
-### Système de notification
+### Watchdog
 
-Le client pourrait avoir la possibilité de recevoir des notifications sous forme SMS ou sous format mail pour la mise à jour de l'état d'une enquête. Cependant il devra être paramètrable comme par exemple pour les week-ends, les soirées ou encore les vacances.
-
-***
-
-### Gestion de la maintenance 
-Le client souhaite que l'on prenne en main la maintenance et qu'on lui fasse un suivit tout les mois pour les potentiels modifications.
+Le client voudrait que nous utilisions le module Watchdog pour ce qui concerne le monitoring des fichiers du répertoire contenant les fichiers ciblés.
 
 ***
 
 ## Le coût du projet 
-Estimation du temps de travail: 50 heures  
-tarif par heure: 52€/h
+Estimation du temps de travail: 20 heures  
+tarif par heure: 34€/h
 
 ***
