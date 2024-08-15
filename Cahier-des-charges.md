@@ -15,7 +15,7 @@ Dans le cadre de son travaille, [Nom du client] se retrouve obligé de notifier 
 ***
 
 ## Objectif du client
-Pour pouvoir simplifier les manœuvres de modifications du système, [Nom du client] aimerait disposer d'une application de surveillance permettant de notifier les autres employés des changements éventuels dans le répertoire du système de gestion afin d'automatiquement modifier les métadonnées inscrites dans un fichier CSV mais aussi de garder une fichier des logs de tout changement parut dans le répertoire. 
+Pour pouvoir simplifier les manœuvres de modifications du système, [Nom du client] aimerait disposer d'une application de surveillance permettant de notifier les autres employés des changements éventuels dans le répertoire du système de gestion afin d'automatiquement modifier les métadonnées inscrites dans un fichier CSV mais aussi de garder une liste des logs dans un fichier approprié. 
 
 ***
 
