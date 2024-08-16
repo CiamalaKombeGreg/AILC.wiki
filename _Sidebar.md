@@ -10,3 +10,4 @@
 [Méthodes](https://github.com/CiamalaKombeGreg/AILC/wiki/Sp%C3%A9cification-des-m%C3%A9thodes)
 
 # Vidéo de présentation
+[Vidéo démo](https://youtu.be/sMBFGKHtXD0)
