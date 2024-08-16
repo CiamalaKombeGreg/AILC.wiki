@@ -49,7 +49,7 @@ Chaque évènements apportées aux fichiers du répertoires (Suppression, créat
 
 ## Exigences non fonctionnel
 
-L'application devra comprendre une interface en ligne de commande et devra . Le client voudrait aussi que le programme soit réalisé en python. 
+L'application devra comprendre une interface en ligne de commande. Le client voudrait aussi que le programme soit réalisé en python. 
 
 ***
 
