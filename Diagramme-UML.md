@@ -2,8 +2,10 @@
 ![image](https://github.com/user-attachments/assets/092c19cb-8ce4-41a0-a597-0d047b856122)
 
 ## Explication
-Dans le cadre du projet présentez, nous n'avons pas trouvez la nécessitée plusieurs classes. Plusieurs classes importé sont utilsées dans le projet (cmd, watchdog, etc.) mais n'ayant pas de directes liens avec le fonctionnements des autres.
+Les deux classes principales sont **File** et **Pervision**, par la suite, divers fichiers peuvent être incorporés.
 
-Nous avons donc ici la classe *File*, principale est unique qui nous sert à encoder les données des fichiers directement dans un dictionnaire. Ce dernier nous servira de mémoires comparatifs pour chaque fichiers du répertoire désigner.
+La classe File est celle où seront créé chaque objet contenant les métadonnées des fichiers choisis. La classe fichier est donc une représentation des fichiers dont les les données sont importées.
+
+La classe Pervision quand à elle, hérite de la classe **Cmd** dont je rappelle, est une interface en Shell.
 
 Question d'utilisation, **les méthodes affectant le nom et la date de création ne seront pas utilisez car elle ne devrait normalement pas changer.**
