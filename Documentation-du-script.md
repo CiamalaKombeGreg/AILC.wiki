@@ -14,3 +14,16 @@ L'application fonctionne via l'utilisation de trois fichiers principale:
 ### Fichier main.py
 ![image](https://github.com/user-attachments/assets/8619ef1f-e443-4b5b-ae3c-f16bf662c711)
 
+Bien sûr, les librairies importées sont d'importance primaire. Nous en utilisons 8 dans ce cas là avec 1 import visant le fichier pervision.py.
+
+* import os : principalement pour faire des appel en console  
+* import cmd : classe qui nous permet d'initialiser l'interface en ligne de commande  
+* import sys : utilisé pour récuperer les arguments envoyé lors du lancement du programme  
+* import logging : utilisé pour configurer la façon dont les logs créés par Watchdog seront encodés  
+* import argparse : pour créer le système d'argument lors du lancement de l'application  
+* from watchdog.observers import Observer : on importe l'observateur charger de surveiller le répertoire  
+* from watchdog.events import LoggingEventHandler : on importe le module permettant de manipuler les évènements détecter  
+* from pervision import analyse, afficher : on importe deux fonctions permettant d'analyser le répertoire et d'afficher les données récupérer sur les fichiers de ce dernier  
+
+
+
