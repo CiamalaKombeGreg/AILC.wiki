@@ -31,4 +31,4 @@ La première est utilisée par l'une des méthode de la classe **Pervision**, el
 
 La seconde est utilisée par la méthode de même nom comprise dans le module charger de manipuler les évènements détecter. Elle est importante car c'est elle qui permet d'automatiquement mettre à jour les donner du fichier **meta.csv** ainsi que la variable contenant les objets 'File'.
 
-Nous avons ensuite la classe **Pervision** initier avec ces méthodes (voir ici)
+Nous avons ensuite la classe **Pervision** initier avec ces méthodes (voir [ici](https://github.com/CiamalaKombeGreg/AILC/wiki/Sp%C3%A9cification-des-m%C3%A9thodes))
