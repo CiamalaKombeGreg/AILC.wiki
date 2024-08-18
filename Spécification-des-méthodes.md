@@ -1,5 +1,5 @@
 # Méthodes de la classe File
-## __str__ (self)
+## __ str __ (self)
 surcharge et réécrit l'appelle d'écriture de la classe (par exemple lors d'un print()) 
 PRE : -  
 POST : retourne une string composée des données de l'objet.
