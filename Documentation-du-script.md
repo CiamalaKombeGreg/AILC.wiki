@@ -89,4 +89,10 @@ La dernière section de la définition permet d'écrire nos métadonnées direct
 
 Nous pouvons voir ici l'utilité du module **csv** finalement utilisé pour pour écrire dans le fichier _meta.csv_.
 
-La dernière fonction présente ne sert qu'à afficher le contenu de la variable _files_ contenant l'ensemble des objet 'File'. Ci-dessous, on essaie de créer un tableau pour afficher cela en forme.
+![image](https://github.com/user-attachments/assets/86524366-2d2b-430e-85b1-0c0a5786e54f)
+
+La dernière fonction présente ne sert qu'à afficher le contenu de la variable _files_ contenant l'ensemble des objet 'File'. Ci-dessus, on essaie de créer un tableau pour afficher cela en forme.
+
+![image](https://github.com/user-attachments/assets/2267e702-6819-4276-8dbc-063c39e7e88e)
+
+Un dictionnaire est utilisées pour encoder la largeur de chaque colonnes.
