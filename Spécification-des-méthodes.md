@@ -38,3 +38,23 @@ POST : le paramètre **new_datem** sera affecter à l'attribut datec de l'objet 
 encode la nouvelle sélection de 'taille' dans l'attribut correspondant de l'objet classe.
 PRE : -  
 POST : le paramètre **new_taille** sera affecter à l'attribut taille de l'objet classe.
+
+## do_pervision (self, arg)
+demande l'utilisation d'argument pour d'analyser le répertoire ou d'afficher les données des fichiers. analysée.
+PRE : -
+POST : l'argument donnée sera comparer pour lancer l'une des options possibles.
+
+## do_ls (self, _(arg)_)
+permet d'afficher le répertoire sur la console. L'argument ne doit pas être donner mais est nécessaire au bon fonctionnement de la méthode.
+PRE : -
+POST : print le répertoire en console via un appel en ligne de commande.
+
+## do_cls (self, _(arg)_)
+permet d'effacer le contenu écrit en console. Une fonction est appeler qui se charge de faire l'appel en ligne de commande. L'argument ne doit pas être donner mais est nécessaire au bon fonctionnement de la méthode.
+PRE : -
+POST : efface le contenu afficher en console via un appel en ligne de commande.
+
+## do_fermer (self, _(arg)_)
+fermer l'interface en ligne de command et met fin au programme. L'argument ne doit pas être donner mais est nécessaire au bon fonctionnement de la méthode.
+PRE : -
+POST : écrit en console un message d'aurevoir et retourne le `Boolean` 'true' pour mettre fin à la boucle de l'application.
