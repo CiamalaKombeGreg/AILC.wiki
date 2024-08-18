@@ -39,6 +39,8 @@ encode la nouvelle sélection de 'taille' dans l'attribut correspondant de l'obj
 PRE : -  
 POST : le paramètre **new_taille** sera affecter à l'attribut taille de l'objet classe.
 
+# Méthodes de la classe Pervision
+
 ## do_pervision (self, arg)
 demande l'utilisation d'argument pour d'analyser le répertoire ou d'afficher les données des fichiers. analysée.  
 PRE : -  
