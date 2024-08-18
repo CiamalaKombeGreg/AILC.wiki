@@ -1,4 +1,9 @@
 # Méthodes de la classe File
+## __str__ (self)
+surcharge et réécrit l'appelle d'écriture de la classe (par exemple lors d'un print()) 
+PRE : -  
+POST : retourne une string composée des données de l'objet.
+
 ## *GETTER* nom (self)
 renvoie le l'attribut nom de l'objet classe.  
 PRE : -  
