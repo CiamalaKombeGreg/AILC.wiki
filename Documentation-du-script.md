@@ -25,5 +25,8 @@ Bien sûr, les librairies importées sont d'importance primaire. Nous en utiliso
 * `from watchdog.events import LoggingEventHandler` : on importe le module permettant de manipuler les évènements détecter  
 * `from pervision import analyse, afficher` : on importe deux fonctions permettant d'analyser le répertoire et d'afficher les données récupérer sur les fichiers de ce dernier  
 
+Deux fonctions importants sont rajouter juste avant l'initialisation de la class Pervision: `cls()` et `any_event()`.
 
+La première est utilisée par l'une des méthode de la classe **Pervision**, elle permet d'appeler en console la commande charger d'effacer le contenu affiché.
 
+La seconde est utilisée par la méthode de même nom comprise dans le module charger de manipuler les évènements détecter. Elle est importante car c'est elle qui permet d'automatiquement mettre à jour les donner du fichier **meta.csv** ainsi que la variable contenant les objets 'File'.
