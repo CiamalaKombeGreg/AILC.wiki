@@ -33,4 +33,10 @@ La seconde est utilisée par la méthode de même nom comprise dans le module ch
 
 Nous avons ensuite la classe **Pervision** initier avec ces méthodes (voir [ici](https://github.com/CiamalaKombeGreg/AILC/wiki/Sp%C3%A9cification-des-m%C3%A9thodes#m%C3%A9thodes-de-la-classe-pervision)) ainsi que les paramètre pour personnaliser notre interface: une intro pour présentez l'application, une prompt pour simuler l'interface en shell et même un fichier pour être lier si nécessaire.
 
-Par la suite, nous arrivons l'appel principale du fichier où commence l'application.
+**Par la suite, nous arrivons l'appel principale du fichier où commence l'application.**
+
+![image](https://github.com/user-attachments/assets/e5eb7cf4-bb92-46ba-b83f-7daab731d328)
+
+Le module argparse est utilisé juste ici pour forcer l'utilisation d'un argument pour lancer le programme.
+
+
