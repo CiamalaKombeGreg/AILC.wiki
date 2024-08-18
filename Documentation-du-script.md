@@ -59,4 +59,4 @@ Dans le même cas que le fichier précédent, quelques modules sont importés po
 
 La classe 'File' est utilisé comme plan de structure de chaque objet contenant les métadonnées d'un fichier. Ici, l'on encadre uniquement le nom, la date de création, la date de modification et la taille en octets du fichier analysé.
 
-Pour ce qui est des méthodes, elles sont principalement utilisées pour récupérer et changer les attribut d'instance de l'objet (informez vous )
+Pour ce qui est des méthodes, elles sont principalement utilisées pour récupérer et changer les attribut d'instance de l'objet (informez vous [ici](https://github.com/CiamalaKombeGreg/AILC/wiki/Sp%C3%A9cification-des-m%C3%A9thodes#m%C3%A9thodes-de-la-classe-file)).
