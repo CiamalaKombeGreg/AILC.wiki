@@ -42,3 +42,7 @@ Le module **argparse** est utilisé juste ici pour forcer l'utilisation d'un arg
 ![image](https://github.com/user-attachments/assets/8c9a7b52-7bb4-428c-b799-91757a112982)
 
 Le **Logging** permettant de personnaliser la structure des logs de Watchdog est configurer juste après.
+
+![image](https://github.com/user-attachments/assets/ef870240-9740-427f-81ea-61b55bf824cd)
+
+Pour finir, une superposition de condition sont utilisées pour vérifier le type d'argument reçu. On le rappelle, on demande ici un répertoire existant.
