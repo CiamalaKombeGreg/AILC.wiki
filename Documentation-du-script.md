@@ -53,7 +53,7 @@ Dans le cas où toutes les conditions sont respecter, l'observateur et le module
 
 ![image](https://github.com/user-attachments/assets/23e5845d-c113-4b84-8b14-6045a192b44b)
 
-Dans le même cas que le fichier précédent, quelques modules sont importés pour utiliser l'application a bon escient, une petite différence est le rajout du module **datetime** permettant de gérer les dates analysé sur les fichiers.
+Dans le même cas que le fichier précédent, quelques modules sont importés pour utiliser l'application a bon escient, une petite différence est le rajout du module **datetime** et **csv** permettant de gérer les dates analysé sur les fichiers et le second d'y écrire des données.
 
 ![image](https://github.com/user-attachments/assets/5a1accdc-a1cc-4e73-81c6-417e205f215f)
 
@@ -65,4 +65,28 @@ Pour ce qui est des méthodes, elles sont principalement utilisées pour récup�
 
 On arrive maintenant dans la fonction **analyser** qui s'occupe de la récupération des métadonnées des fichiers présent dans le répertoire choisi, cette définition ne reçoit qu'un argument qui est le chemin d'accès du répertoire.
 
-Dans l'image ci-dessus, un teste est effectuer pour vérifier que le répertoire existe toujours en cas de suppression accidentelle (quel idiot...). Elle permet stopper la continuation de la fonction et efface le contenu du fichier **meta.csv** qui pour savoir, contient les dernières métadonnées enregistrés de façon permanente.
+Dans l'image ci-dessus, un teste est effectuer pour vérifier que le répertoire existe toujours en cas de suppression accidentelle (quel idiot...). Elle permet stopper la continuation de la fonction et efface le contenu du fichier **meta.csv** qui pour savoir, contient les dernières métadonnées enregistrés de façon permanente. De plus, elle permet de vider la variable contenant les objets 'File', comme pour dire, mieux vaut éviter de supprimer le répertoire en question.
+
+Pour ce faire, on ouvre le fichier _meta.csv _en écriture (m). Cela efface le contenu du fichier que nous refermons par la suite. Une exception est utiliser au cas où un problème surviendrait lors de l'ouverture du fichier (ce qui ne devrait normalement jamais arriver).
+
+![image](https://github.com/user-attachments/assets/dfe8d409-b982-4099-b6de-733d8091af15)
+
+C'est dans cette section du code que les données sont récupérer, nous avons ici une nouvelle utilisation du module **os** qui nous permet de "fetch" les métadonnées de chaque fichier du répertoire.
+
+Par la suite, les données sont soit utilisées pour changer un objet 'File' qui correspondrait au nom du fichier ou dans un autre cas, un nouvelle objet sera créer pour correspondre à ce dernier.
+
+![image](https://github.com/user-attachments/assets/f0604bdb-584b-495d-be5c-2b46dd283409)
+
+On peut voir que directement après, une fonction n'ayant pour but que de vider et effacer les fichiers n'existant plus de la variable les contenant est appelée.
+
+![image](https://github.com/user-attachments/assets/902237d2-dc3a-41ec-be04-918c7feefd4c)
+
+Cette fonction n'est pas conséquente et ne fait que supprimer les objet de la classe qui ne sont pas retrouvé dans le répertoire. A notez que la fonction reçoit deux ensembles en paramètre qui sont les clés des chaque objet et la liste des noms de fichiers retrouver.
+
+![image](https://github.com/user-attachments/assets/95009dbf-db26-455a-bada-3a79a41b4655)
+
+La dernière section de la définition permet d'écrire nos métadonnées directement dans le fichier via un appelle d'écriture. Une méthode d'exception est utilisée en cas possible de problème lors de l'ouverture du fichier.
+
+Nous pouvons voir ici l'utilité du module **csv** finalement utilisé pour pour écrire dans le fichier _meta.csv_.
+
+La dernière fonction présente ne sert qu'à afficher le contenu de la variable _files_ contenant l'ensemble des objet 'File'. Ci-dessous, on essaie de créer un tableau pour afficher cela en forme.
