@@ -96,3 +96,36 @@ La dernière fonction présente ne sert qu'à afficher le contenu de la variable
 ![image](https://github.com/user-attachments/assets/2267e702-6819-4276-8dbc-063c39e7e88e)
 
 Un dictionnaire est utilisées pour encoder la largeur de chaque colonnes.
+
+***
+
+## Test
+### Test de création
+
+![image](https://github.com/user-attachments/assets/68354bca-6b9f-4ed1-8bf7-41307ba84595)
+
+Pour le teste de création, nous initions un objet 'File' avec des données hard codées.
+
+![image](https://github.com/user-attachments/assets/bc5f1b98-522a-48a8-ab9d-5545266bf2ea)
+
+On utilise ici la classe 'File' importer du fichier pervision.py pour tester ci les méthode fonctionne.
+
+![image](https://github.com/user-attachments/assets/3f8f431d-0a49-46f1-aa42-7aa61cd8e45c)
+
+On teste ensuite les méthodes setter de la classe.
+
+![image](https://github.com/user-attachments/assets/a8f98ccf-8d8f-4520-ab6d-a0b98118827c)
+
+Une méthode se basant sur analyse est crée pour tester les conditions ainsi que le "fetch" des métadonnées.
+
+![image](https://github.com/user-attachments/assets/0764b535-729f-4e29-b209-5e06190119f2)
+
+En fonction du path et fichier, le retour correspondra à l'une des valeurs demandées.
+
+![image](https://github.com/user-attachments/assets/538e5665-85a8-456a-ba3e-91a9fab8e81a)
+
+Le dernier teste portera sur la suppression des objet non pertinent, on a ici une fonction similaire à celle du fichier pervision.py, sauf qu'elle renvoie une valeur.
+
+![image](https://github.com/user-attachments/assets/0ca41023-5dc6-4cdd-b5f1-050cd95ea543)
+
+L'ensemble renvoyé doit correspondre à celle demander. Il faut noter qu'il est impossible que la variable contenant les objets 'File' se retrouve avec un fichier manquant, une seule exception est lors de l'ouverture du fichier où la variable est vide.
