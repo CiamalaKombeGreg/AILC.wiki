@@ -37,6 +37,8 @@ Nous avons ensuite la classe **Pervision** initier avec ces méthodes (voir [ici
 
 ![image](https://github.com/user-attachments/assets/e5eb7cf4-bb92-46ba-b83f-7daab731d328)
 
-Le module argparse est utilisé juste ici pour forcer l'utilisation d'un argument pour lancer le programme.
+Le module **argparse** est utilisé juste ici pour forcer l'utilisation d'un argument pour lancer le programme.
 
+![image](https://github.com/user-attachments/assets/8c9a7b52-7bb4-428c-b799-91757a112982)
 
+Le **Logging** permettant de personnaliser la structure des logs de Watchdog est configurer juste après.
