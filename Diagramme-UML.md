@@ -9,3 +9,5 @@ La classe File est celle où seront créé chaque objet contenant les métadonn�
 La classe Pervision quand à elle, hérite de la classe **Cmd** dont je rappelle, est une interface en Shell. Plusieurs fonctions ont été rajouter pour pouvoir interagir avec la classe (cls, ls, etc.).
 
 Question d'utilisation, **les méthodes affectant le nom et la date de création ne seront pas utilisez car elle ne devrait normalement pas changer.**
+
+[NOTE : La méthode SET taille ne renvoie rien (VOID) et la méthode GET taille renvoie un string et non pas un integer]
