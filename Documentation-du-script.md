@@ -9,8 +9,8 @@ L'application fonctionne via l'utilisation de trois fichiers principale:
 
 2. le fichier pervision.py où sera placer le blueprint de la classe 'File' ainsi que le variable contenant tous les objets 'File' enregistrés. Des fonctions permettant de manipuler cette variable et les fichiers seront également définit dans ce fichier.  
 
-3. le fichier log utilisée par Watchdog, ici en l'occurrence watchdog.log.
+3. le fichier log utilisée par **Watchdog**, ici en l'occurrence _watchdog.log_.
 
-## Fonctionnement
-### Librairies
+### Fichier main.py
 ![image](https://github.com/user-attachments/assets/8619ef1f-e443-4b5b-ae3c-f16bf662c711)
+
