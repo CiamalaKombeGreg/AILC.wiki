@@ -46,3 +46,12 @@ Le **Logging** permettant de personnaliser la structure des logs de Watchdog est
 ![image](https://github.com/user-attachments/assets/ef870240-9740-427f-81ea-61b55bf824cd)
 
 Pour finir, une superposition de condition sont utilisées pour vérifier le type d'argument reçu. On le rappelle, on demande ici un répertoire existant.
+
+Dans le cas où toutes les conditions sont respecter, l'observateur et le module de manipulation d'évènements seront initier et la boucle pour lancer l'interface sera appelée.
+
+### Fichier pervision.py
+
+![image](https://github.com/user-attachments/assets/23e5845d-c113-4b84-8b14-6045a192b44b)
+
+Dans le même cas que le fichier précédent, quelques modules sont importés pour utiliser l'application a bon escient, une petite différence est le rajout du module **datetime** permettant de gérer les dates analysé sur les fichiers.
+
