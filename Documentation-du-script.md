@@ -129,3 +129,7 @@ Le dernier teste portera sur la suppression des objet non pertinent, on a ici un
 ![image](https://github.com/user-attachments/assets/0ca41023-5dc6-4cdd-b5f1-050cd95ea543)
 
 L'ensemble renvoyé doit correspondre à celle demander. Il faut noter qu'il est impossible que la variable contenant les objets 'File' se retrouve avec un fichier manquant, une seule exception est lors de l'ouverture du fichier où la variable est vide.
+
+![image](https://github.com/user-attachments/assets/d7423564-3da8-42a7-b3a6-27a0b54579ae)
+
+Voici le coverage finale...
