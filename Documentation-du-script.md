@@ -55,3 +55,8 @@ Dans le cas où toutes les conditions sont respecter, l'observateur et le module
 
 Dans le même cas que le fichier précédent, quelques modules sont importés pour utiliser l'application a bon escient, une petite différence est le rajout du module **datetime** permettant de gérer les dates analysé sur les fichiers.
 
+![image](https://github.com/user-attachments/assets/5a1accdc-a1cc-4e73-81c6-417e205f215f)
+
+La classe 'File' est utilisé comme plan de structure de chaque objet contenant les métadonnées d'un fichier. Ici, l'on encadre uniquement le nom, la date de création, la date de modification et la taille en octets du fichier analysé.
+
+Pour ce qui est des méthodes, elles sont principalement utilisées pour récupérer et changer les attribut d'instance de l'objet (informez vous )
