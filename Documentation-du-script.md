@@ -30,3 +30,5 @@ Deux fonctions importants sont rajouter juste avant l'initialisation de la class
 La première est utilisée par l'une des méthode de la classe **Pervision**, elle permet d'appeler en console la commande charger d'effacer le contenu affiché.
 
 La seconde est utilisée par la méthode de même nom comprise dans le module charger de manipuler les évènements détecter. Elle est importante car c'est elle qui permet d'automatiquement mettre à jour les donner du fichier **meta.csv** ainsi que la variable contenant les objets 'File'.
+
+Nous avons ensuite la classe **Pervision** initier avec ces méthodes (voir ici)
